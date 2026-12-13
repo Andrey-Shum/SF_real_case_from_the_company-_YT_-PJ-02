@@ -132,6 +132,10 @@ img {
     background-color: #D0EEEE;
 }
 
+.header__button:active {
+    background-color: #0FAFA5;
+}
+
 .header__burger {
     display: none;
     width: 40px;
@@ -250,7 +254,7 @@ img {
 
 
 /* ========================================
-   5. Сетка статей
+   5. Сетка статей на главной странице
 ======================================== */
 
 .articles {
@@ -304,7 +308,7 @@ img {
 
 
 /* ========================================
-   7. Категории на изображениях
+   7. Категории на изображениях карточек
 ======================================== */
 
 .article-card__category {
@@ -469,7 +473,7 @@ img {
 }
 
 
-/* Подписка */
+/* Форма подписки */
 
 .footer__subscription-title {
     margin: 0 0 16px;
@@ -524,7 +528,7 @@ img {
 }
 
 
-/* Социальные сети */
+/* Социальные сети и партнёры */
 
 .footer__social {
     display: flex;
@@ -615,6 +619,9 @@ img {
    11. Доступность
 ======================================== */
 
+/* Скрытие элементов только визуально,
+   сохраняя их доступными для скринридеров */
+
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -626,6 +633,8 @@ img {
     white-space: nowrap;
     border: 0;
 }
+
+/* Видимый фокус при навигации с клавиатуры */
 
 a:focus-visible,
 button:focus-visible,
@@ -641,284 +650,7 @@ input:focus-visible {
 
 
 /* ========================================
-   12. Страница отдельной статьи
-======================================== */
-
-.article-page {
-    width: 100%;
-    background-color: #FFFFFF;
-}
-
-.article-page__container {
-    padding: 16px 0 60px;
-}
-
-.article-page__layout {
-    display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
-    align-items: start;
-    gap: 40px;
-}
-
-.article {
-    min-width: 0;
-}
-
-.article__header {
-    margin-bottom: 24px;
-}
-
-.article__title {
-    margin: 0 0 16px;
-    color: #333333;
-    font-size: 40px;
-    font-weight: 700;
-    line-height: 1.25;
-}
-
-.article__meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    color: #868686;
-    font-size: 14px;
-    line-height: 1.5;
-}
-
-.article__author {
-    color: #494949;
-    font-weight: 600;
-}
-
-
-/* Изображения статьи */
-
-.article__figure {
-    margin: 0 0 24px;
-}
-
-.article__image {
-    display: block;
-    width: 100%;
-    max-height: 450px;
-    border-radius: 16px;
-    object-fit: cover;
-}
-
-
-/* Содержание статьи */
-
-.article__contents {
-    margin-bottom: 32px;
-    padding: 24px;
-    border-radius: 16px;
-    background-color: #F3F7FE;
-}
-
-.article__contents-title {
-    margin: 0 0 16px;
-    font-size: 20px;
-    font-weight: 700;
-}
-
-.article__contents ul {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin: 0;
-    padding-left: 20px;
-}
-
-.article__contents a {
-    color: #2963A3;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-
-.article__contents a:hover {
-    color: #16AFA5;
-}
-
-
-/* Текст статьи */
-
-.article__section {
-    margin-bottom: 32px;
-    scroll-margin-top: 20px;
-}
-
-.article__section h2 {
-    margin: 0 0 16px;
-    color: #333333;
-    font-size: 24px;
-    line-height: 1.35;
-}
-
-.article__section h3 {
-    margin: 24px 0 12px;
-    color: #333333;
-    font-size: 19px;
-    line-height: 1.4;
-}
-
-.article__section p {
-    margin: 0 0 16px;
-    color: #333333;
-    font-size: 16px;
-    line-height: 1.65;
-}
-
-.article__quote {
-    margin: 24px 0;
-    padding: 20px 24px;
-    border-left: 4px solid #16C8BB;
-    background-color: #F3F7FE;
-    color: #333333;
-    font-size: 18px;
-    font-weight: 700;
-    line-height: 1.5;
-}
-
-.article__list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin: 0 0 24px;
-    padding-left: 24px;
-    font-size: 16px;
-    line-height: 1.6;
-}
-
-.article__list li::marker {
-    color: #16C8BB;
-    font-weight: 700;
-}
-
-
-/* Категории статьи */
-
-.article__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 32px 0;
-}
-
-.article__tags a {
-    padding: 6px 12px;
-    border: 1px solid #C1C5CD;
-    border-radius: 20px;
-    color: #494949;
-    font-size: 13px;
-    transition:
-        background-color 0.2s ease,
-        border-color 0.2s ease;
-}
-
-.article__tags a:hover {
-    border-color: #16C8BB;
-    background-color: #F0FAF9;
-}
-
-
-/* Карточка автора */
-
-.article__author-card {
-    padding: 24px;
-    border: 1px solid #DEDEDE;
-    border-radius: 16px;
-    background-color: #FFFFFF;
-}
-
-.article__author-label {
-    color: #868686;
-    font-size: 13px;
-}
-
-.article__author-name {
-    margin: 8px 0;
-    font-size: 20px;
-}
-
-.article__author-info p {
-    margin: 0;
-    color: #666666;
-    font-size: 14px;
-    line-height: 1.5;
-}
-
-
-/* ========================================
-   13. Боковая колонка статьи
-======================================== */
-
-.article-sidebar {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}
-
-.sidebar-card {
-    padding: 24px;
-    border-radius: 16px;
-    background-color: #F3F7FE;
-    text-align: center;
-}
-
-.sidebar-card--consultation {
-    background-color: #FFF3EB;
-}
-
-.sidebar-card--info {
-    background-color: #E6F7F5;
-}
-
-.sidebar-card__illustration {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100px;
-    height: 100px;
-    margin: 0 auto 20px;
-    border-radius: 50%;
-    background-color: #DDF3F1;
-    color: #16AFA5;
-    font-size: 48px;
-}
-
-.sidebar-card__title {
-    margin: 0 0 12px;
-    color: #333333;
-    font-size: 20px;
-    line-height: 1.35;
-}
-
-.sidebar-card__text {
-    margin: 0 0 20px;
-    color: #666666;
-    font-size: 14px;
-    line-height: 1.55;
-}
-
-.sidebar-card__button {
-    display: inline-block;
-    padding: 12px 18px;
-    border-radius: 4px;
-    background-color: #16C8BB;
-    color: #FFFFFF;
-    font-size: 14px;
-    font-weight: 700;
-    transition: background-color 0.2s ease;
-}
-
-.sidebar-card__button:hover {
-    background-color: #12B5AA;
-}
-
-
-/* ========================================
-   14. Адаптация для планшетов
+   12. Адаптация для планшетов
 ======================================== */
 
 @media (max-width: 1240px) {
@@ -961,9 +693,8 @@ input:focus-visible {
 }
 
 
-
 /* ========================================
-   15. Адаптация главной страницы и шапки
+   13. Адаптация главной страницы и шапки
 ======================================== */
 
 @media (max-width: 900px) {
@@ -975,7 +706,7 @@ input:focus-visible {
         grid-column: span 3;
     }
 
-    /* Шапка */
+    /* Шапка и мобильная навигация */
 
     .header__container {
         position: relative;
@@ -1022,10 +753,7 @@ input:focus-visible {
         gap: 30px;
     }
 
-    .footer__subscription {
-        grid-column: 1 / -1;
-    }
-
+    .footer__subscription,
     .footer__social {
         grid-column: 1 / -1;
     }
@@ -1033,7 +761,7 @@ input:focus-visible {
 
 
 /* ========================================
-   16. Адаптация для небольших экранов
+   14. Адаптация для небольших экранов
 ======================================== */
 
 @media (max-width: 600px) {
@@ -1121,7 +849,7 @@ input:focus-visible {
 
 
 /* ========================================
-   17. Дополнительная адаптация
+   15. Дополнительная адаптация подвала
 ======================================== */
 
 @media (max-width: 400px) {
@@ -1137,26 +865,36 @@ input:focus-visible {
 
 
 /* ==========================================================
-   18. Финальные стили страницы статьи article.html
-   Основной макет: десктоп 1440 px
-   Эти правила переопределяют прежние стили статьи выше.
+   16. Страница отдельной статьи article.html
+   Основной макет: десктоп
 ========================================================== */
 
+/* Основной контейнер страницы */
+
 .article-page {
+    position: relative;
+    isolation: isolate;
     width: 100%;
-    background: #FFFFFF;
+    background-color: #FFFFFF;
+    overflow-x: clip;
 }
 
 .article-page__container {
+    position: relative;
+    z-index: 1;
     width: min(1200px, calc(100% - 40px));
     max-width: 1200px;
     margin: 0 auto;
     padding: 16px 0 60px;
 }
 
+/* Хлебные крошки статьи */
+
 .article-page .breadcrumbs {
     margin: 0 0 56px;
 }
+
+/* Основная сетка: статья и боковая колонка */
 
 .article-page__layout {
     position: relative;
@@ -1170,10 +908,15 @@ input:focus-visible {
 }
 
 .article {
-    min-width: 0;
     width: 100%;
+    min-width: 0;
     color: #333333;
 }
+
+
+/* ========================================
+   17. Заголовок и метаданные статьи
+======================================== */
 
 .article__header {
     margin: 0 0 36px;
@@ -1184,9 +927,9 @@ input:focus-visible {
     margin: 0 0 16px;
     color: #333333;
     font-family: "Montserrat", sans-serif;
-    font-size: 40px;
+    font-size: 48px;
     font-weight: 700;
-    line-height: 1.2;
+    line-height: 56px;
 }
 
 .article__meta {
@@ -1199,14 +942,23 @@ input:focus-visible {
     line-height: 20px;
 }
 
+
+/* ========================================
+   18. Изображение и содержание статьи
+======================================== */
+
+/* Главное изображение */
+
 .article__hero {
     display: block;
     width: 100%;
     height: 331px;
     margin: 0 0 24px;
-    object-fit: cover;
     border-radius: 0;
+    object-fit: cover;
 }
+
+/* Оглавление */
 
 .article__contents {
     margin: 0 0 48px;
@@ -1214,7 +966,7 @@ input:focus-visible {
     background: transparent;
 }
 
-.article__contents h2 {
+.article__contents-title {
     margin: 0 0 16px;
     color: #333333;
     font-size: 16px;
@@ -1222,7 +974,7 @@ input:focus-visible {
     line-height: 24px;
 }
 
-.article__contents ul {
+.article__contents-list {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -1231,7 +983,7 @@ input:focus-visible {
     list-style: none;
 }
 
-.article__contents li {
+.article__contents-item {
     position: relative;
     padding-left: 32px;
     color: #333333;
@@ -1239,14 +991,14 @@ input:focus-visible {
     line-height: 24px;
 }
 
-.article__contents li::before {
-    content: "⌄";
+.article__contents-item::before {
     position: absolute;
     top: 0;
     left: 0;
     color: #16C8BB;
     font-size: 20px;
     line-height: 24px;
+    content: "⌄";
 }
 
 .article__contents li.article__contents-subitem {
@@ -1257,11 +1009,20 @@ input:focus-visible {
     content: none;
 }
 
-.article__contents a {
+.article__contents-link {
     color: #333333;
     text-decoration: underline;
     text-underline-offset: 3px;
 }
+
+.article__contents-link:hover {
+    color: #16AFA5;
+}
+
+
+/* ========================================
+   19. Текстовые блоки статьи
+======================================== */
 
 .article__section {
     margin: 0 0 24px;
@@ -1302,6 +1063,11 @@ input:focus-visible {
     margin-bottom: 24px;
 }
 
+
+/* ========================================
+   20. Цитаты
+======================================== */
+
 .article__quote {
     margin: 24px 0;
     padding: 24px;
@@ -1329,9 +1095,74 @@ input:focus-visible {
     text-align: right;
 }
 
-.article__quote--large {
-    margin: 24px 0;
+/* Первая цитата — с декоративной иконкой */
+
+.article > blockquote.article__quote {
+    position: relative;
+    background-color: #F3F7FE;
+    background-image: url("../images/icons/Kav.svg");
+    background-repeat: no-repeat;
+    background-position: left 24px top 20px;
+    background-size: 80px auto;
 }
+
+.article > blockquote.article__quote cite {
+    text-align: left;
+}
+
+/* Вторая цитата — с декоративным фоном */
+
+.article__quote--large {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 485px;
+    max-width: 100%;
+    height: 128px;
+    min-height: 128px;
+    margin: 24px auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    overflow: visible;
+}
+
+.article__quote--large::before {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 240px;
+    height: 168px;
+    background-image: url("../images/icons/Vector.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 0;
+    content: "";
+}
+
+.article__quote--large p {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+    color: #333333;
+}
+
+
+/* ========================================
+   21. Дополнительные текстовые блоки
+   и списки
+======================================== */
 
 .article__what-else {
     margin-bottom: 24px;
@@ -1354,20 +1185,25 @@ input:focus-visible {
 }
 
 .article__check-list li::before {
-    content: "✓";
     position: absolute;
     top: 0;
     left: 0;
     color: #16AFA5;
     font-size: 20px;
     font-weight: 700;
+    content: "✓";
 }
+
+
+/* ========================================
+   22. Изображения с подписями
+======================================== */
 
 .article__captioned-image {
     margin: 24px 0 32px;
 }
 
-.article__captioned-image img {
+.article__captioned-image-img {
     display: block;
     width: 100%;
     height: 331px;
@@ -1381,6 +1217,11 @@ input:focus-visible {
     line-height: 20px;
 }
 
+
+/* ========================================
+   23. Нижняя часть статьи
+======================================== */
+
 .article__lower-content {
     display: flex;
     flex-direction: column;
@@ -1392,6 +1233,8 @@ input:focus-visible {
     margin: 0;
 }
 
+/* Изображение рядом с текстом */
+
 .article__image-text {
     display: grid;
     grid-template-columns: minmax(0, 282px) minmax(0, 1fr);
@@ -1400,7 +1243,7 @@ input:focus-visible {
     margin: 0;
 }
 
-.article__image-text > img {
+.article__image-text-img {
     display: block;
     width: 100%;
     height: 380px;
@@ -1422,9 +1265,14 @@ input:focus-visible {
     grid-template-columns: 281px minmax(0, 1fr);
 }
 
-.article__image-text--hands > img {
+.article__image-text--hands .article__image-text-img {
     height: 174px;
 }
+
+
+/* ========================================
+   24. Упражнения
+======================================== */
 
 .article__exercise {
     display: flex;
@@ -1461,6 +1309,11 @@ input:focus-visible {
     background: rgba(3, 178, 165, 0.10);
 }
 
+
+/* ========================================
+   25. Сетка изображений
+======================================== */
+
 .article__image-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1471,19 +1324,25 @@ input:focus-visible {
     min-width: 0;
 }
 
-.article__image-grid img {
+.article__image-grid-img {
     display: block;
     width: 100%;
     height: 235px;
     object-fit: cover;
 }
 
-.article__image-grid p {
-    margin: 16px 0 0;
+.article__image-grid-text {
+    display: block;
+    margin: 16px 0 0 !important;
     color: #333333;
     font-size: 16px;
     line-height: 24px;
 }
+
+
+/* ========================================
+   26. Теги статьи
+======================================== */
 
 .article__tags {
     display: flex;
@@ -1502,7 +1361,9 @@ input:focus-visible {
 }
 
 
-/* Боковая колонка */
+/* ========================================
+   27. Боковая колонка статьи
+======================================== */
 
 .article-sidebar {
     position: relative;
@@ -1514,6 +1375,20 @@ input:focus-visible {
     min-width: 0;
     margin: 0;
 }
+
+/* Общие настройки карточек боковой колонки */
+
+.sidebar-card {
+    padding: 24px;
+    border-radius: 16px;
+    background-color: #F3F7FE;
+    text-align: center;
+}
+
+
+/* ========================================
+   28. Карточка записи
+======================================== */
 
 .sidebar-card--booking {
     display: flex;
@@ -1551,6 +1426,11 @@ input:focus-visible {
     line-height: 20px;
 }
 
+
+/* ========================================
+   29. Кнопка боковой карточки
+======================================== */
+
 .sidebar-card__button {
     display: flex;
     align-items: center;
@@ -1568,11 +1448,17 @@ input:focus-visible {
     line-height: 24px;
     text-align: center;
     text-decoration: none;
+    transition: background-color 0.2s ease;
 }
 
 .sidebar-card__button:hover {
     background: #269D94;
 }
+
+
+/* ========================================
+   30. Карточка психолога
+======================================== */
 
 .sidebar-card--psychologist {
     position: relative;
@@ -1588,6 +1474,8 @@ input:focus-visible {
     box-shadow: 0 30px 25px #EFF5FB;
     text-align: center;
 }
+
+/* Метки в верхней части карточки */
 
 .sidebar-card__labels {
     position: absolute;
@@ -1606,6 +1494,8 @@ input:focus-visible {
     font-size: 12px;
     line-height: 18px;
 }
+
+/* Фотография психолога */
 
 .sidebar-card__avatar {
     display: block;
@@ -1629,6 +1519,8 @@ input:focus-visible {
     font-weight: 600;
     line-height: 24px;
 }
+
+/* Опыт и специализация */
 
 .sidebar-card__experience {
     display: flex;
@@ -1682,12 +1574,17 @@ input:focus-visible {
 }
 
 .sidebar-card--psychologist li::before {
-    content: "✓";
     position: absolute;
     left: 0;
     color: #35B3A9;
     font-weight: 700;
+    content: "✓";
 }
+
+
+/* ========================================
+   31. Дополнительные карточки и изображения
+======================================== */
 
 .sidebar-card__gift,
 .sidebar-card__sessions {
@@ -1710,7 +1607,9 @@ input:focus-visible {
 }
 
 
-/* Нижний призыв к действию */
+/* ========================================
+   32. Нижний призыв к действию
+======================================== */
 
 .article-cta {
     position: relative;
@@ -1764,9 +1663,13 @@ input:focus-visible {
 }
 
 
-/* Планшеты */
+/* ========================================
+   33. Адаптация страницы статьи: планшеты
+======================================== */
 
 @media (max-width: 1050px) {
+
+    /* Основная сетка статьи */
 
     .article-page__layout {
         grid-template-columns: minmax(0, 1fr) 260px;
@@ -1782,6 +1685,8 @@ input:focus-visible {
         line-height: 44px;
     }
 
+    /* Изображения рядом с текстом */
+
     .article__image-text,
     .article__image-text--portrait,
     .article__image-text--hands {
@@ -1792,7 +1697,7 @@ input:focus-visible {
         max-width: 100%;
     }
 
-    /* Декор по краю страницы скрываем */
+    /* На этой ширине боковой декор скрывается */
 
     .article-page::before,
     .article-page::after {
@@ -1800,7 +1705,14 @@ input:focus-visible {
     }
 }
 
+
+/* ========================================
+   34. Адаптация страницы статьи: до 900 px
+======================================== */
+
 @media (max-width: 900px) {
+
+    /* Статья и боковая колонка располагаются друг под другом */
 
     .article-page__layout {
         grid-template-columns: 1fr;
@@ -1821,9 +1733,13 @@ input:focus-visible {
 }
 
 
-/* Телефоны */
+/* ========================================
+   35. Адаптация страницы статьи: телефоны
+======================================== */
 
 @media (max-width: 600px) {
+
+    /* Контейнер и хлебные крошки */
 
     .article-page__container {
         width: calc(100% - 32px);
@@ -1834,6 +1750,8 @@ input:focus-visible {
         margin-bottom: 24px;
     }
 
+    /* Заголовок и шапка статьи */
+
     .article__title {
         font-size: 28px;
         line-height: 36px;
@@ -1843,20 +1761,28 @@ input:focus-visible {
         margin-bottom: 24px;
     }
 
+    /* Главное изображение */
+
     .article__hero {
         height: 220px;
         margin-bottom: 24px;
     }
 
+    /* Оглавление */
+
     .article__contents {
         margin-bottom: 32px;
     }
+
+    /* Заголовки разделов */
 
     .article__section h2,
     .article__section-title {
         font-size: 21px;
         line-height: 28px;
     }
+
+    /* Изображения и текст */
 
     .article__image-text,
     .article__image-text--portrait,
@@ -1865,19 +1791,21 @@ input:focus-visible {
         grid-template-columns: 1fr;
     }
 
-    .article__image-text > img {
+    .article__image-text-img {
         width: 100%;
         height: auto;
         max-height: 380px;
     }
 
-    .article__image-text--hands > img {
+    .article__image-text--hands .article__image-text-img {
         height: 174px;
     }
 
-    .article__captioned-image img {
+    .article__captioned-image-img {
         height: 220px;
     }
+
+    /* Упражнения и цитаты */
 
     .article__exercise {
         padding: 18px;
@@ -1888,9 +1816,13 @@ input:focus-visible {
         font-size: 16px;
     }
 
+    /* Боковая колонка */
+
     .article-sidebar {
         grid-template-columns: 1fr;
     }
+
+    /* Нижний призыв к действию */
 
     .article-cta {
         min-height: 0;
@@ -1925,7 +1857,7 @@ input:focus-visible {
         height: 126px;
     }
 
-    /* Разделитель */
+    /* Декоративный разделитель */
 
     .article__divider-decoration {
         width: 178.75px;
@@ -1936,154 +1868,60 @@ input:focus-visible {
 
 
 /* ========================================
-   19. Декоративные элементы страницы статьи
+   36. Декоративные элементы страницы статьи
 ======================================== */
 
+/* Общий слой декоративных элементов уже настроен
+   в .article-page: position, isolation, overflow */
 
-/* Общий слой декоративных элементов */
-
-.article-page {
-    position: relative;
-    isolation: isolate;
-    overflow: visible;
-}
-
-/* Основное содержимое располагается
-   поверх декоративных элементов */
-
-.article-page__container {
-    position: relative;
-    z-index: 1;
-}
-
-/* Декор vector-1.svg средина */
+/* Основной декоративный элемент в средней части */
 
 .article-page::before {
-    content: "";
     position: absolute;
     left: 84.86%;
     right: -32.5%;
     top: 43.46%;
     bottom: 45.93%;
-
     background-image: url("../images/icons/vector-1.svg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
-
     transform: rotate(180deg);
-
     pointer-events: none;
     z-index: 0;
+    content: "";
 }
 
-
-/* Декор vector-1.svg нижняя */
+/* Декоративный элемент в нижней части */
 
 .article-page::after {
-    content: "";
     position: absolute;
     left: 94.93%;
     right: -13.82%;
     top: 92.33%;
     bottom: 3.47%;
-
     background-image: url("../images/icons/vector-1.svg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
-
     pointer-events: none;
     z-index: 0;
-}
-
-/* Первая цитата — Ана Крымская */
-
-.article > blockquote.article__quote {
-    position: relative;
-    background-color: #F3F7FE;
-    background-image: url("../images/icons/Kav.svg");
-    background-repeat: no-repeat;
-    background-position: left 24px top 20px;
-    background-size: 80px auto;
-}
-
-.article > blockquote.article__quote cite {
-    text-align: left;
-}
-
-
-/* Вторая цитата Vector.svg за текстом */
-
-.article__quote--large {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 485px;
-    max-width: 100%;
-    height: 96px;
-    min-height: 96px;
-    margin: 24px auto;
-    padding: 0;
-
-    border: 0;
-    background: transparent;
-
-    overflow: visible;
-}
-
-.article__quote--large::before {
     content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-
-    width: 240px;
-    height: 168px;
-
-    background-image: url("../images/icons/Vector.svg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    z-index: 0;
 }
 
-.article__quote--large p {
-    position: relative;
-    z-index: 1;
-
-    width: 100%;
-    margin: 0;
-
-    font-family: "Montserrat", sans-serif;
-    font-size: 16px;
-    font-style: italic;
-    font-weight: 400;
-    line-height: 24px;
-    text-align: center;
-    color: #333333;
-}
-
-
-/* Разделитель GroupLin.svg */
+/* Декоративный разделитель между блоками */
 
 .article__divider-decoration {
     display: block;
     width: 178.75px;
     height: 32px;
-    margin: 32px auto;
+    margin: 0px auto;
     object-fit: contain;
 }
 
+/* Изображение и текст располагаются поверх декора */
 
-/* Изображение и текст поверх декоративного фона */
-
-.article__image-text--portrait > img,
+.article__image-text--portrait .article__image-text-img,
 .article__image-text--portrait > div {
     position: relative;
     z-index: 1;

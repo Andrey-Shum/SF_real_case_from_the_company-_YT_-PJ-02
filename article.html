@@ -23,18 +23,35 @@
             </a>
 
             <button class="header__burger" type="button" aria-label="Открыть меню"
-                aria-expanded="false" aria-controls="main-navigation">
-                <span></span><span></span><span></span>
+                    aria-expanded="false" aria-controls="main-navigation">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
             </button>
 
             <nav class="header__navigation" id="main-navigation" aria-label="Основная навигация">
                 <ul class="header__menu">
-                    <li><a href="#" class="header__link">О нас</a></li>
-                    <li><a href="#" class="header__link">Тарифы</a></li>
-                    <li><a href="#" class="header__link">Для бизнеса</a></li>
-                    <li><a href="#" class="header__link">Психологам</a></li>
-                    <li><a href="#" class="header__link">Материалы <span class="header__arrow">⌄</span></a></li>
-                    <li><a href="#" class="header__link">FAQ</a></li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__link">О нас</a>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__link">Тарифы</a>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__link">Для бизнеса</a>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__link">Психологам</a>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__link">
+                            Материалы
+                            <span class="header__arrow" aria-hidden="true">⌄</span>
+                        </a>
+                    </li>
+                    <li class="header__menu-item">
+                        <a href="#" class="header__link">FAQ</a>
+                    </li>
                 </ul>
             </nav>
 
@@ -47,9 +64,9 @@
 
             <nav class="breadcrumbs" aria-label="Хлебные крошки">
                 <a href="index.html">Главная</a>
-                <span class="breadcrumbs__separator">›</span>
+                <span class="breadcrumbs__separator" aria-hidden="true">›</span>
                 <a href="index.html">Блог</a>
-                <span class="breadcrumbs__separator">›</span>
+                <span class="breadcrumbs__separator" aria-hidden="true">›</span>
                 <span aria-current="page">Как не утонуть в тревоге и управлять своими страхами</span>
             </nav>
 
@@ -57,10 +74,10 @@
 
                 <article class="article">
                     <header class="article__header">
-                        <h1 class="article__title">Как не утонуть в тревоге<br>и управлять своими страхами</h1>
+                        <h1 class="article__title">Как не утонуть в тревоге и управлять своими страхами</h1>
                         <div class="article__meta">
                             <span>Автор: Лиза Файнтух</span>
-                            <span>·</span>
+                            <span aria-hidden="true">·</span>
                             <time datetime="2021-08-21">21.08.2021</time>
                         </div>
                     </header>
@@ -68,20 +85,24 @@
                     <img class="article__hero" src="images/article-4.png"
                         alt="Девушка спокойно лежит на поверхности воды">
 
-                    <div class="article__contents">
-                        <h2>Содержание</h2>
-                        <ul>
-                            <li><a href="#section-mom">Как понять, что отношения с мамой были дисфункциональными и привели к травме?</a></li>
-                            <li class="article__contents-subitem"><a href="#section-mom">Мама привет!</a></li>
-                            <li class="article__contents-subitem"><a href="#section-mom">Под под заголовок под заголовком</a></li>
-                            <li class="article__contents-subitem"><a href="#section-mom">Под под под заголовок под заголовком</a></li>
-                            <li class="article__contents-subitem"><a href="#section-mom">Под под под под заголовок под заголовком</a></li>
-                            <li><a href="#section-trauma">Как понять, что вы страдаете от материнской травмы?</a></li>
+                   <nav class="article__contents" aria-label="Содержание статьи">
+                        <h2 class="article__contents-title">Содержание</h2>
+                        <ul class="article__contents-list">
+                            <li class="article__contents-item">
+                                <a class="article__contents-link" href="#section-mom">
+                                    Что еще можно делать с тревогой?
+                                </a>
+                            </li>
+                            <li class="article__contents-item">
+                                <a class="article__contents-link" href="#section-trauma">
+                                    Как расширить репертуар реакций?
+                                </a>
+                            </li>
                         </ul>
-                    </div>
+                    </nav>
 
                     <section class="article__section article__intro">
-                        <h3>Заголовок </h3>
+                        <h2>Как справляться с тревогой?</h2>
                         <p>Один из самых важных навыков, которые может дать работа с психотерапевтом — умение в разных ситуациях по-разному обходиться со своими эмоциями. Снять этот процесс с автопилота и перевести его в поле сознания.</p>
                         <p>Давайте, к примеру, разберем тревогу. Можно разложить перед собой целую коллекцию доступных реакций и выбрать нужную:</p>
                     </section>
@@ -100,7 +121,11 @@
                     </section>
 
                     <figure class="article__captioned-image">
-                        <img src="images/article-8.png" alt="Люди идут по светлому городскому пространству">
+                        <img
+                            class="article__captioned-image-img"
+                            src="images/article-8.png"
+                            alt="Люди идут по светлому городскому пространству"
+                        >
                         <figcaption>Онтогенез речи отражает групповой эриксоновский гипноз.</figcaption>
                     </figure>
 
@@ -114,7 +139,11 @@
                         <p>Одна из ключевых задач психотерапии как раз и заключается в том, чтобы этот репертуар расширять и обучать человека пользоваться доступными ему реакциями в той последовательности, пропорции и объеме, которые подходят именно ему. Без оглядки на то, «как правильно» или «как у других».</p>
 
                         <div class="article__image-text article__image-text--portrait">
-                            <img src="images/rectangle-3.png" alt="Девушка в шляпе и солнцезащитных очках">
+                            <img
+                                class="article__image-text-img"
+                                src="images/rectangle-3.png"
+                                alt="Девушка в шляпе и солнцезащитных очках"
+                            >
                             <div>
                                 <p>Чем шире доступный вам репертуар реакций и чем более осознанно вы можете выбирать из него то, что лучше всего подойдет в каждой конкретной ситуации, тем больше будет ваша устойчивость к стрессу, депрессии, неопределенности, да и к жизни в целом.</p>
                                 <p>А еще порой можно разрешить себе тревогу заесть чем-то вкусным.</p>
@@ -135,7 +164,11 @@
                         </ul>
 
                         <div class="article__image-text article__image-text--hands">
-                            <img src="images/rectangle-2.png" alt="Руки людей, поддерживающих друг друга">
+                            <img
+                                class="article__image-text-img"
+                                src="images/rectangle-2.png"
+                                alt="Руки людей, поддерживающих друг друга"
+                            >
                             <p>Чем шире доступный вам репертуар реакций и чем более осознанно вы можете выбирать из него то, что лучше всего подойдет в каждой конкретной ситуации, тем больше будет ваша устойчивость к стрессу.</p>
                         </div>
 
@@ -147,13 +180,21 @@
                         </div>
 
                         <div class="article__image-grid">
-                            <div>
-                                <img src="images/Rectangle.png" alt="Стул с книгами и чашкой">
-                                <p>Чем шире доступный вам репертуар реакций и чем более осознанно вы можете выбирать из него то, что лучше всего подойдет в каждой конкретной ситуации, тем больше будет ваша устойчивость к стрессу, депрессии, неопределенности, да и к жизни в целом.</p>
+                            <div class="article__image-grid-item">
+                                <img
+                                    class="article__image-grid-img"
+                                    src="images/Rectangle.png"
+                                    alt="Стул с книгами и чашкой"
+                                >
+                                <p class="article__image-grid-text">Чем шире доступный вам репертуар реакций и чем более осознанно вы можете выбирать из него то, что лучше всего подойдет в каждой конкретной ситуации, тем больше будет ваша устойчивость к стрессу, депрессии, неопределенности, да и к жизни в целом.</p>
                             </div>
-                            <div>
-                                <img src="images/rectangle-1.png" alt="Девушка на спасательной вышке на закате">
-                                <p>Чем шире доступный вам репертуар реакций и чем более осознанно вы можете выбирать из него то, что лучше всего подойдет в каждой конкретной ситуации, тем больше будет ваша устойчивость к стрессу, депрессии, неопределенности, да и к жизни в целом.</p>
+                            <div class="article__image-grid-item">
+                                <img
+                                    class="article__image-grid-img"
+                                    src="images/rectangle-1.png"
+                                    alt="Девушка на спасательной вышке на закате"
+                                >
+                                <p class="article__image-grid-text">Чем шире доступный вам репертуар реакций и чем более осознанно вы можете выбирать из него то, что лучше всего подойдет в каждой конкретной ситуации, тем больше будет ваша устойчивость к стрессу, депрессии, неопределенности, да и к жизни в целом.</p>
                             </div>
                         </div>
 

@@ -37,7 +37,7 @@ if (burger && navigation) {
     // Закрытие после выбора пункта меню
     navigation.querySelectorAll('.header__link').forEach((link) => {
         link.addEventListener('click', () => {
-            closeMenu();
+            closeMenu(true);
         });
     });
 
